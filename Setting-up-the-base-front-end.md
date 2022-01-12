@@ -59,4 +59,6 @@ Replace the h1 element within app.jsx with new divs and components as shown belo
 
 This  is the final step to setup the file and folder structure.
 
+![](https://github.com/iam-gage/krypto/blob/main/screenshots/success.png)
+
 
