@@ -31,7 +31,7 @@ Once this key was generated, I copied the public get from ~/.ssh/id_rsa.pub into
 This allows me to do passwordless pulls and pushes.  All repository authentications are done via ssh.
 
 ## Installing  and running REACT was done following all tutorial steps
-![](https://github.com/iam-gage/krypto/blob/7256d216d957f0586ba3d09be80ead254f6d201c/screenshots/Screenshot%20from%202022-01-12%2000-24-09.png)
+
 
 
 
