@@ -9,7 +9,7 @@ Welcome to the krypto wiki!
 
 Git config after all the setup is done.
 
-`age@gage-webdev2-box ~/Projects/krypto (setup) $ cat .git/config 
+`
 [core]
 	repositoryformatversion = 0
 	filemode = true
