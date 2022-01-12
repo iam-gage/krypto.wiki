@@ -20,7 +20,7 @@ choose REACT for all other options.
 
 # Run these commands to finish the installation and run REACT.
 
-`npm install`
-`npm run dev`
+1. `npm install`
+2. `npm run dev`
 
 If all steps were done without error you will see a succesfull page on localhost:3000.
