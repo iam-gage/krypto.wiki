@@ -1,5 +1,6 @@
 
 # Install node
+This will install node on the server
 `apt install npm`
 
 # Create 2 folders inside the project folder
