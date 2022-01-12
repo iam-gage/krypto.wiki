@@ -10,20 +10,21 @@ This folder will contain all the components we need to code for the applications
 
 App.jsx file will need to be modified to import these components.
 
+# New files and folders 
 ```
 from the client folder :
 create  src/components
-create  src/components/navbar.jsx
-create  src/components/footer.jsx
-create  src/components/loader.jsx
-create  src/components/services.jsx
-create  src/components/transactions.jsx
-create  src/components/welcome.jsx
+create  src/components/Navbar.jsx
+create  src/components/Footer.jsx
+create  src/components/Loader.jsx
+create  src/components/Services.jsx
+create  src/components/Transactions.jsx
+create  src/components/Welcome.jsx
 create  src/components/index.js
 ```
 
 
-creates a basic functional component called navbar that returns and h1 that says navbar
+creates a basic functional component called Navbar that returns an h1 that says Navbar
 ```
 const Navbar = () => {
 return (
@@ -31,17 +32,17 @@ return (
 );
 }
 
-export default navbar
+export default Navbar
 ```
 
 repeat this code in all the components but replace the name from 'Navbar' to the new component.
 
-all these are then imported to src/app.jsx with this line
+all these are then imported within the src/app.jsx with this line below
 
 `
 import { Navbar, Welcome, Footer, Services, Transactions } from './components';
 `
-Replace the h1  with new divs and components.  
+Replace the h1 element within app.jsx with new divs and components as shown below 
 
 ```
 <div className="main-h-screen">
