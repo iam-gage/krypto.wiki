@@ -28,9 +28,9 @@ Git config after all the setup is done.
 ssh key was generated using ssh key gen
 Once this key was generated, I copied the public get from ~/.ssh/id_rsa.pub into my github deploy settings under a newly created key.
 
-This allows me to do passwordless pulls and pushes.  All repository authenications are done via ssh.
+This allows me to do passwordless pulls and pushes.  All repository authentications are done via ssh.
 
-## Installing  and running react was done following all tutorial steps
+## Installing  and running REACT was done following all tutorial steps
 
 
 
