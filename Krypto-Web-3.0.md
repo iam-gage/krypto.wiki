@@ -9,20 +9,22 @@ Welcome to the krypto wiki!
 
 Git config after all the setup is done.
 
-`[core]`
-        `repositoryformatversion = 0`
-        `filemode = true`
-        `bare = false`
-        `logallrefupdates = true`
-`[remote "origin"]`
-        `url = ssh://git@github.com/iam-gage/krypto`
-        `fetch = +refs/heads/*:refs/remotes/origin/*`
-`[branch "main"]`
-        `remote = origin`
-        `merge = refs/heads/main`
-`[branch "setup"]`
-        `remote = origin`
-        `merge = refs/heads/setup`
+`age@gage-webdev2-box ~/Projects/krypto (setup) $ cat .git/config 
+[core]
+	repositoryformatversion = 0
+	filemode = true
+	bare = false
+	logallrefupdates = true
+[remote "origin"]
+	url = ssh://git@github.com/iam-gage/krypto
+	fetch = +refs/heads/*:refs/remotes/origin/*
+[branch "main"]
+	remote = origin
+	merge = refs/heads/main
+[branch "setup"]
+	remote = origin
+	merge = refs/heads/setup
+`
 
 
 ssh key was generated using ssh-keygen
