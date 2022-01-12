@@ -30,7 +30,7 @@ Once this key was generated, I copied the public get from ~/.ssh/id_rsa.pub into
 
 This allows me to do passwordless pulls and pushes.  All repository authenications are done via ssh.
 
-
+## Installing  and running react was done following all tutorial steps
 
 
 
